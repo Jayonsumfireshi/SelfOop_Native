@@ -9,6 +9,10 @@ add_library(selfoop SHARED
     jni/selfoop_hook.cpp
 )
 
+target_include_directories(selfoop PRIVATE
+    jni
+)
+
 target_compile_options(selfoop PRIVATE
     -Wall
     -Wextra
